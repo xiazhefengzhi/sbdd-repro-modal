@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 从第三方下载的待查文件，不属于本仓库
+_untrusted/
+
+# 上游 MolCRAFT 源码：CC-BY-NC-SA 许可，请自行 clone 并用 MOLCRAFT_SRC 指向它
+molcraft_repo/
+MolCRAFT/
+
+# 数据和权重都在 Modal Volume 上，不要提交
+data/
+logs/
+checkpoints/
+*.lmdb
+*.ckpt
+*.pt
+*.pdbqt
+*.pqr

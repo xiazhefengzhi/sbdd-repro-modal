@@ -1,0 +1,37 @@
+{
+  "run": "smoke",
+  "metrics": {
+    "vina_score_avg": -10.176400000000001,
+    "vina_score_med": -10.223,
+    "vina_min_avg": -10.979400000000002,
+    "vina_min_med": -10.701,
+    "vina_dock_avg": -11.456399999999999,
+    "vina_dock_med": -11.328,
+    "se_25": 421.90999999999997,
+    "se_50": 758.86,
+    "se_75": 1116.81,
+    "clash_avg": 4.4,
+    "rmsd_lt2_pct": 100.0,
+    "rmsd_avg": 0.7835071216905904,
+    "qed_avg": 0.6169177621097207,
+    "sa_avg": 0.592,
+    "div_pct": 40.31154429962177,
+    "bf_pct": 60.0,
+    "sr_pct": 60.0,
+    "complete_pct": 100.0,
+    "valid_pct": 100.0
+  },
+  "diag": {
+    "n_pockets": 1,
+    "n_molecules": 5,
+    "n_sampled": 10,
+    "vina_score_ok": 5,
+    "vina_min_ok": 5,
+    "vina_dock_ok": 5,
+    "strain_ok": 5,
+    "clash_ok": 5,
+    "rmsd_ok": 5,
+    "errors": 0
+  },
+  "generated_at": "2026-12-03T05:07:12.208378Z"
+}

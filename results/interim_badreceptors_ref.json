@@ -1,0 +1,40 @@
+{
+  "run": "official_s100_n100",
+  "reference": true,
+  "metrics": {
+    "vina_score_avg": -5.545341463414634,
+    "vina_score_med": -5.379,
+    "vina_min_avg": -6.259365853658536,
+    "vina_min_med": -6.126,
+    "vina_dock_avg": -7.121292682926828,
+    "vina_dock_med": -7.157,
+    "se_25": 33.489999999999995,
+    "se_50": 96.20000000000002,
+    "se_75": 184.84500000000003,
+    "clash_avg": 4.4,
+    "rmsd_lt2_pct": 34.146341463414636,
+    "rmsd_avg": 4.2597004483889105,
+    "qed_avg": 0.46417798562508095,
+    "sa_avg": 0.704390243902439,
+    "div_pct": null,
+    "bf_pct": 24.390243902439025,
+    "sr_pct": 26.829268292682926,
+    "complete_pct": 97.75,
+    "valid_pct": 99.59
+  },
+  "diag": {
+    "n_pockets": 41,
+    "n_pockets_degenerate": 38,
+    "n_pockets_bad_receptor": 13,
+    "n_molecules": 41,
+    "n_sampled": 10000,
+    "vina_score_ok": 41,
+    "vina_min_ok": 41,
+    "vina_dock_ok": 41,
+    "strain_ok": 39,
+    "clash_ok": 40,
+    "rmsd_ok": 41,
+    "errors": 0
+  },
+  "generated_at": "2026-12-03T06:22:38.852604Z"
+}
