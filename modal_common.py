@@ -40,7 +40,11 @@ HERE = Path(__file__).parent
 # 上游代码**不包含**在本仓库里（它是 CC-BY-NC-SA 许可），请自行 clone。
 REPO = Path(os.environ.get(
     "MOLCRAFT_SRC", str(HERE.parent / "molcraft_repo" / "src" / "MolCRAFT")))
-if not (REPO / "train_bfn.py").exists():
+# 只在本地校验。这个模块通过 add_local_python_source 也会在容器里被 import，
+# 而容器里的 HERE 是 /root，算出来的默认路径必然不存在 —— 在那里 raise
+# 会让每个函数在启动阶段就挂掉（报 SystemExit: 找不到 MolCRAFT 源码）。
+# 容器里本来也不需要这个路径：源码在镜像构建时就已经拷进 WORK 了。
+if modal.is_local() and not (REPO / "train_bfn.py").exists():
     raise SystemExit(
         f"找不到 MolCRAFT 源码：{REPO}\n"
         f"  git clone --depth 1 https://github.com/GenSI-THUAIR/MolCRAFT.git\n"
